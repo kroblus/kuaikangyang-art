@@ -1,6 +1,6 @@
 # 快康养 · 武汉日常
 
-从江面上的一班轮渡，到桂花树下的一段散步。三幅图为快康养小程序创作，描绘长者和家人熟悉的武汉日常。
+从江面上的一班轮渡，到桂花树下的一段散步。四幅图为快康养小程序创作，描绘长者和家人熟悉的武汉日常。
 
 [![晨渡，武汉江桥和一艘轮渡](mini/river.jpg)](original/river.png)
 
@@ -11,6 +11,10 @@
 [![老人说起生活中的心愿，顾问在听](mini/talk.jpg)](original/talk.png)
 
 [![两位长者在桂花树下选择散步路线](mini/walk.jpg)](original/walk.png)
+
+[![桂花窗前 · 双人间合成示意，非机构实景](mini/room.jpg)](original/room.png)
+
+[房间原画](original/room.png) · [小程序版](mini/room.jpg)　仅用作空间示意，不能据此判断实际房型、采光或设施。
 
 ## 图片说明
 
